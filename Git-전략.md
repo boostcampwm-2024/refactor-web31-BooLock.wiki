@@ -1,4 +1,4 @@
-### branch
+### Branch
 
 - main - dev(be/fe/통합 분리) - feat(feature)/bug 단위로 쪼개 구현
 
@@ -16,7 +16,7 @@
 - feat는 서로의 기능이 겹치지 않는 선에서 작게 쪼개기 (conflict 방지)
 - hotfix 및 chore은 main, dev에 긴급으로 생성 가능
 
-### issue
+### Issue
 
 - 제목: [fe-feat] / [fe-bug] <구현할 기능 or 버그 요약>
 - 템플릿
@@ -36,7 +36,7 @@
 - [ ] 작업 할 내용
 ```
 
-### pull request
+### Pull Request
 
 - 템플릿
 
