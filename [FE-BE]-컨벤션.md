@@ -1,7 +1,5 @@
 # Front-End Convention
 - 참고링크: [FE 코딩 컨벤션](https://velog.io/@bleuuue/Front-End-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- 기본적인 ESLint, Prettier 규칙
-
 - 들여쓰기  `2문자`
 - 작은 따옴표 `‘ ‘`
 - `Arrow function`
