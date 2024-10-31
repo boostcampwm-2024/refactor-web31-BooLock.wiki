@@ -2,6 +2,8 @@
 
 - main - dev(be/fe/통합 분리) - feat(feature)/bug 단위로 쪼개 구현
 
+<p align="center"><image width="600px" src="https://github.com/user-attachments/assets/9d9d2066-3375-4582-803c-2df3eb2c318c"/></p>
+
 ```markdown
 └ main
   └ dev
