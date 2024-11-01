@@ -8,6 +8,10 @@
 ## 🧙‍♀️ 협업 전략 (브랜치 구조와 분업하기, 의존적인 작업하기)
 [Git 전략](https://github.com/boostcampwm-2024/web31-boostproject/wiki/Git-%EC%A0%84%EB%9E%B5)
 
+[Issue, PR 템플릿](https://github.com/boostcampwm-2024/web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
+
+[커밋 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 [FE / BE 코드 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 <br />
