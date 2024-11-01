@@ -1,0 +1,6 @@
+<h1><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">🏠 Home</h1>
+<h1>🤝 협업 전략</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Git-%EC%A0%84%EB%9E%B5">🌳 Git 전략</li>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 컨벤</li>
+  </ul>
