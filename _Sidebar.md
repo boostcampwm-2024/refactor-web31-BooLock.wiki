@@ -4,7 +4,6 @@
     <li>🌳 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Git-%EC%A0%84%EB%9E%B5">Git 전략</a></li>
     <li>✍️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF">Issue, PR 템플릿</a></li>
     <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a></li>
-  </ul>
     <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 코드 컨벤션</a></li>
   </ul>
 
