@@ -21,3 +21,6 @@
 [기획](https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&t=lvvAqCKVXHE9dsJK-1)
 
 [디자인](https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&t=FWAA8aGEiDWDjCeN-1)
+
+
+## 🗣️ 회의록
