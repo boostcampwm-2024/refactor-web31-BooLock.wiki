@@ -26,10 +26,10 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%9423%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 23일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%9427%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 27일</a></li>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 28일</a></li>
   </ul>
 <h2>1주차</h2>
   <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 28일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 29일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 30일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 31일</a></li>
