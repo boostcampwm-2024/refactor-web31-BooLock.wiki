@@ -15,8 +15,12 @@
 <h1>🎨 디자인</h1>
   <ul>
     <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">피그마</a></li>
-
   </ul>
+<h1>🎙️ 발표</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-(24.10.31)">1주차 발표</a></li>
+  </ul>
+
 <h1>🗣️ 회의록</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%9423%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 23일</a></li>
