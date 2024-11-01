@@ -18,6 +18,7 @@
   </ul>
 <h1>🎙️ 발표</h1>
   <ul>
+    <li><a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=105-434&t=6eHB6TUofKaRbxLG-1">발표 자료</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-(24.10.31)">1주차 발표</a></li>
   </ul>
 
