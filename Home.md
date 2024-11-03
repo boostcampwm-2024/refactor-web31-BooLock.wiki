@@ -5,23 +5,23 @@
 
 <br />
 
-## 🧙‍♀️ 협업 전략 (브랜치 구조와 분업하기, 의존적인 작업하기)
-[Git 전략](https://github.com/boostcampwm-2024/web31-boostproject/wiki/Git-%EC%A0%84%EB%9E%B5)
+## 🧙‍♀️ 협업 전략
+- [Git 전략](https://github.com/boostcampwm-2024/web31-boostproject/wiki/Git-%EC%A0%84%EB%9E%B5)
 
-[Issue, PR 템플릿](https://github.com/boostcampwm-2024/web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [Issue, PR 템플릿](https://github.com/boostcampwm-2024/web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
-[커밋 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [커밋 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-[FE / BE 코드 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [FE / BE 코드 컨벤션](https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 <br />
 
-## 📌 그라운드룰 (최소한의 규칙, 무엇이 필요한가는 다같이 찾아보세요)
-[그라운드 룰](https://github.com/boostcampwm-2024/web31-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 📌 그라운드룰
+- [그라운드 룰](https://github.com/boostcampwm-2024/web31-boostproject/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 <br />
 
 ## 🎨 기획/디자인 링크
-[기획](https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&t=lvvAqCKVXHE9dsJK-1)
+- [기획](https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&t=lvvAqCKVXHE9dsJK-1)
 
-[디자인](https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&t=FWAA8aGEiDWDjCeN-1)
+- [디자인](https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&t=FWAA8aGEiDWDjCeN-1)
