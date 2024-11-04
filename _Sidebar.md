@@ -23,7 +23,7 @@
 
 <h1>🗣️ 회의록</h1>
 <details>
-<summary>0주차</summary>
+<summary>0️⃣주차</summary>
 <div markdown="1">
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%9423%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 23일</a></li>
@@ -33,13 +33,22 @@
 </details>
 
 <details>
-<summary>1주차</summary>
+<summary>1️⃣주차</summary>
 <div markdown="1">
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 28일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 29일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 30일</a></li>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98">10월 31일</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>2️⃣주차</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a></li>
   </ul>
 </div>
 </details>
