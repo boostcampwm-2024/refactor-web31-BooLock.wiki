@@ -46,6 +46,6 @@
 
 <h1>📖 학습정리</h1>
   <ul>
-    <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[이영재] Blockly 설치 및 사용법</a></li>
+    <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
   </ul>
 
