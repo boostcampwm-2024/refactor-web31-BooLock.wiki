@@ -58,6 +58,7 @@
   <ul>
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook snippet</a></li>
