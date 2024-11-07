@@ -63,7 +63,11 @@
     <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook snippet</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Yarn-Berry-Pnpm-71c06df97d604f65b80b11de43f150ef?pvs=4">[유진] Yarn Berry와 Pnpm 알아보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook 
+snippet</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4">[유진] 개발 초기 세팅</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">[나연] GitHub Projects 초기설정</a></li>
  </ul>
 
 <h1>📷 <a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">갤러리<a/></h1>
