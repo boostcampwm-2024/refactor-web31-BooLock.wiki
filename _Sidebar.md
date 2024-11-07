@@ -56,7 +56,6 @@
 
 <h1>📖 학습정리</h1>
   <ul>
-
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
