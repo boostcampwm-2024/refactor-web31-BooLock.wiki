@@ -66,22 +66,60 @@
 </ul>
 
 <h1>📖 학습정리</h1>
-  <ul>
+
+<details>
+<summary>J018_권나연</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">[나연] GitHub Projects 초기설정</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J189_이영재</summary>
+<div markdown="1">
+<ul>
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4">[영재] MongoDB란?</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4">[영재] MongoDB CRUD 쿼리 문법</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/BE-1-507fd1641d3b46208421242ccfffe44f?pvs=4">[현지] 나는 BE 개발자 분들을 존경한다. (1)</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J190_이유진</summary>
+<div markdown="1">
+<ul>
     <li><a href="https://laced-riverbed-47c.notion.site/Yarn-Berry-Pnpm-71c06df97d604f65b80b11de43f150ef?pvs=4">[유진] Yarn Berry와 Pnpm 알아보기</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook 
 snippet</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4">[유진] 개발 초기 세팅</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">[나연] GitHub Projects 초기설정</a></li>
- </ul>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J252_최경일</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J281_홍현지</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/BE-1-507fd1641d3b46208421242ccfffe44f?pvs=4">[현지] 나는 BE 개발자 분들을 존경한다. (1)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
+  </ul>
+</div>
+</details>
 
 <h1>📷 <a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">갤러리<a/></h1>
 
