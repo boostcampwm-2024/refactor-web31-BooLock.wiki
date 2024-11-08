@@ -20,6 +20,7 @@
 <h1>🎙️ 발표</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-(24.10.31)">1주차 발표</a></li>
+    <li><a href="https://www.figma.com/slides/dm7lcsoTlEVO95fhdzMl4L/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%A4%80%EB%B9%84?node-id=0-1&t=FkYDKwkpiAvgBpQf-1">2주차 발표</a></li>
   </ul>
 
 <h1>🗣️ 회의록</h1>
