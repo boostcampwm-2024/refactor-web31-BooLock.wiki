@@ -50,9 +50,9 @@
 <div markdown="1">
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
-    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
-    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
-    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-13477ba9a1b680329d31f5504826bc88?pvs=4">11월 05일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e200b5f017654bf7a1fdac7d71bd6f42?pvs=4">11월 06일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-13577ba9a1b6802ebeede4fb5bface9d?pvs=4">11월 07일</a>
 </li>
   </ul>
 </div>
