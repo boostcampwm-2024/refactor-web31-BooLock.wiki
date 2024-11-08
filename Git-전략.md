@@ -8,11 +8,8 @@
 └ main
   └ dev
     ├ feat/1
-    │ 
-    │ 
-    └ feat/2
-      |
-      └
+    ├ feat/2
+    └ bug/3
 ```
 
 - feat는 서로의 기능이 겹치지 않는 선에서 작게 쪼개기 (conflict 방지)
