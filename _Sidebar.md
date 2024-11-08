@@ -57,6 +57,8 @@
 <h1>📖 학습정리</h1>
   <ul>
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4">[영재] MongoDB란?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4">[영재] MongoDB CRUD 쿼리 문법</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/BE-1-507fd1641d3b46208421242ccfffe44f?pvs=4">[현지] 나는 BE 개발자 분들을 존경한다. (1)</a></li>
