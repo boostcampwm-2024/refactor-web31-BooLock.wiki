@@ -115,7 +115,6 @@ snippet</a></li>
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/BE-1-507fd1641d3b46208421242ccfffe44f?pvs=4">[현지] 나는 BE 개발자 분들을 존경한다. (1)</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
   </ul>
 </div>
