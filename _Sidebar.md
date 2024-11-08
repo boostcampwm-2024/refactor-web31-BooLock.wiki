@@ -58,6 +58,12 @@
 </div>
 </details>
 
+<h1>💡 회고</h1>
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/1-fa5db9989c844adc828cea0eec9f5d05?pvs=4">1주차 회고</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-06b8bb4b37c6416eaadf358ca393cff8?pvs=4">2주차 회고</a>
+</ul>
+
 <h1>📖 학습정리</h1>
   <ul>
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
