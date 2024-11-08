@@ -49,7 +49,11 @@
 <summary>2️⃣주차</summary>
 <div markdown="1">
 <ul>
-    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-e3e836e1055d413c9d816fa59bab6779?pvs=4">11월 04일</a>
+</li>
   </ul>
 </div>
 </details>
