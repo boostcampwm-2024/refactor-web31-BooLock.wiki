@@ -65,6 +65,11 @@
     <li><a href="https://laced-riverbed-47c.notion.site/2-06b8bb4b37c6416eaadf358ca393cff8?pvs=4">2주차 회고</a>
 </ul>
 
+<h1>👩‍🏫 멘토링</h1>
+<ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81-%E2%80%90-11.02">1주차 팀 멘토링</a>
+</ul>
+
 <h1>📖 학습정리</h1>
 
 <details>
