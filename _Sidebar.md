@@ -130,6 +130,7 @@ snippet</a></li>
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">[경일] Storybook 입문 슈웃~</a></li>
   </ul>
 </div>
 </details>
