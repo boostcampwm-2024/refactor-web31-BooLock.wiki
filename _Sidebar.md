@@ -103,6 +103,7 @@
     <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4">[영재] MongoDB란?</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4">[영재] MongoDB CRUD 쿼리 문법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-for-Windows-ae24ff5411414e26b2eda5d68039ec4d?pvs=4">[영재] MongoDB 설치 및 연동하기 (for Windows)</a></li>
   </ul>
 </div>
 </details>
@@ -115,6 +116,9 @@
     <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook 
 snippet</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4">[유진] 개발 초기 세팅</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-editor-48b49c2f196b41278d4f78e6eb03e848?pvs=4">[유진] eslint 규칙을 어겨도 editor에 빨간 줄이 안 뜸</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-config-e2c3547be41e495285c1272a27aa5bc1?pvs=4">[유진] 잠깐, eslint의 새로운 config 시스템에 대해 아시나요?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/0aa982c7be784384a318126f9657757d?pvs=4">[유진] 패키지 버전관리 틸드(~)와 캐럿(^)</a></li>
   </ul>
 </div>
 </details>
