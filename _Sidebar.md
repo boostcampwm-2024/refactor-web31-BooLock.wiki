@@ -65,6 +65,8 @@
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/3-93db5b73906f48719a82a28e33904521?pvs=4">11월 11일</a>
     <li><a href="https://laced-riverbed-47c.notion.site/3-13b77ba9a1b6809299c4f27eea74d5a0?pvs=4">11월 12일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/3-989a6facd1d849dfb8dea128de73e037?pvs=4">11월 13일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/3-989a6facd1d849dfb8dea128de73e037?pvs=4">11월 14일</a>
 </li>
   </ul>
 </div>
@@ -74,11 +76,13 @@
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/1-fa5db9989c844adc828cea0eec9f5d05?pvs=4">1주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/2-06b8bb4b37c6416eaadf358ca393cff8?pvs=4">2주차 회고</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/3-KPT-13f77ba9a1b6806f9804e73d5df0f4bb?pvs=4">3주차 회고</a>
 </ul>
 
 <h1>👩‍🏫 멘토링</h1>
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81-%E2%80%90-11.02">1주차 팀 멘토링</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/2-787269f65fd8489c91366f7ce007d268?pvs=4">3주차 팀 멘토링</a>
 </ul>
 
 <h1>📖 학습정리</h1>
