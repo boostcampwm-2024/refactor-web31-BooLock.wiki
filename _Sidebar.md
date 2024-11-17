@@ -86,7 +86,7 @@
     <li><a href="https://laced-riverbed-47c.notion.site/2-787269f65fd8489c91366f7ce007d268?pvs=4">3주차 팀 멘토링</a>
 </ul>
 
-<h1>📖 학습정리</h1>
+<h1>📖 BooLock위키</h1>
 
 <details>
 <summary>J018_권나연</summary>
