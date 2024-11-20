@@ -73,6 +73,18 @@
 </div>
 </details>
 
+<details>
+<summary>4️⃣주차</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/4-3aacb56e94c342bf8f6dc8882f861390?pvs=4">11월 18일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/4-14277ba9a1b68042a3b7eec56f521d8c?pvs=4">11월 19일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/4-14377ba9a1b6807fb03cd35756fd42fb?pvs=4">11월 20일</a>
+</li>
+  </ul>
+</div>
+</details>
+
 <h1>💡 회고</h1>
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/1-fa5db9989c844adc828cea0eec9f5d05?pvs=4">1주차 회고</a>
