@@ -80,6 +80,7 @@
     <li><a href="https://laced-riverbed-47c.notion.site/4-3aacb56e94c342bf8f6dc8882f861390?pvs=4">11월 18일</a>
     <li><a href="https://laced-riverbed-47c.notion.site/4-14277ba9a1b68042a3b7eec56f521d8c?pvs=4">11월 19일</a>
     <li><a href="https://laced-riverbed-47c.notion.site/4-14377ba9a1b6807fb03cd35756fd42fb?pvs=4">11월 20일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/4-b4793ad502c24307844e2eec0aed5679?pvs=4">11월 21일</a>
 </li>
   </ul>
 </div>
@@ -90,6 +91,8 @@
     <li><a href="https://laced-riverbed-47c.notion.site/1-fa5db9989c844adc828cea0eec9f5d05?pvs=4">1주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/2-06b8bb4b37c6416eaadf358ca393cff8?pvs=4">2주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/3-KPT-13f77ba9a1b6806f9804e73d5df0f4bb?pvs=4">3주차 회고</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/4-KPT-14677ba9a1b68074b2f2c79bebb3c7c8?pvs=4">4주차 회고</a>
+
 </ul>
 
 <h1>👩‍🏫 멘토링</h1>
