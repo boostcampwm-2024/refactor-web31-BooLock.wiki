@@ -87,12 +87,26 @@
 </div>
 </details>
 
+<details>
+<summary>5️⃣주차</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/5-d4d04fb92fd64dceac74d7cb43c7f863?pvs=4">11월 25일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/5-21fdf49769e64ff8884721622edfe035?pvs=4">11월 26일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/5-2af52fa904a14775b28dc035d5101c7f?pvs=4">11월 27일</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/5-db19d4164142463b9eda48929e81b949?pvs=4">11월 28일</a>
+</li>
+  </ul>
+</div>
+</details>
+
 <h1>💡 회고</h1>
 <ul>
     <li><a href="https://laced-riverbed-47c.notion.site/1-fa5db9989c844adc828cea0eec9f5d05?pvs=4">1주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/2-06b8bb4b37c6416eaadf358ca393cff8?pvs=4">2주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/3-KPT-13f77ba9a1b6806f9804e73d5df0f4bb?pvs=4">3주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/4-KPT-14677ba9a1b68074b2f2c79bebb3c7c8?pvs=4">4주차 회고</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/5-KPT-3e25b5650e174654b206acad962a00e8?pvs=4">5주차 회고</a>
 
 </ul>
 
@@ -100,6 +114,7 @@
 <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81-%E2%80%90-11.02">1주차 팀 멘토링</a>
     <li><a href="https://laced-riverbed-47c.notion.site/2-787269f65fd8489c91366f7ce007d268?pvs=4">3주차 팀 멘토링</a>
+    <li><a href="https://laced-riverbed-47c.notion.site/3-320c8c4a700d4f4885efbe93b584ce9f?pvs=4">5주차 팀 멘토링</a>
 </ul>
 
 <h1>📖 BooLock위키</h1>
