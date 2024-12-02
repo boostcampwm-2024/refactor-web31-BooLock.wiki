@@ -66,6 +66,14 @@
   <ul>
     <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">피그마</a></li>
   </ul>
+
+<h1>⭐ 팀 목표</h1>
+  <ul>
+    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
+  </ul>
+
+[]()
+
 <h1>🎙️ 발표</h1>
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-(24.10.31)">1주차 발표</a></li>
