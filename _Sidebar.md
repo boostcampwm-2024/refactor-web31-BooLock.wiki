@@ -75,7 +75,10 @@ snippet</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">[경일] Storybook 입문 슈웃~</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">[경일] 기관 레포에서 Storybook 배포하기</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">[경일] Blockly 커스텀</a></li>
-<details>
+</ul>
+</div>
+</details>
+
 
 <details>
 <summary>J281_홍현지</summary>
@@ -91,8 +94,6 @@ snippet</a></li>
 </details>
 
 
-
-
 <h1>🤝 협업</h1>
   <ul>
     <li>⛳ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%9B%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
@@ -102,9 +103,6 @@ snippet</a></li>
     <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 코드 컨벤션</a></li>
   </ul>
 
-
-
-[]()
 
 <h1>🎙️ 발표</h1>
   <ul>
@@ -208,5 +206,8 @@ snippet</a></li>
 </div>
 </details>
 
-<h1>📷 <a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">갤러리<a/></h1>
+<h1>📷 갤러리</h1>
+<ul>
+  <li><a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">우리들의 기록</a>
+</ul>
 
