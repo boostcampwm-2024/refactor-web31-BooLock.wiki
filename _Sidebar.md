@@ -19,49 +19,154 @@
 
 <h1>📖 BooLock위키</h1>
 
-- ### J018_권나연
-  - [GitHub Projects 초기설정](https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4)
-  - [협업을 위한 Github 설정](https://laced-riverbed-47c.notion.site/Github-8a96da04629b44b397a28a98731c0904?pvs=4)
-  - [Flyout toolbox에 커스텀 여부 파악하기](https://laced-riverbed-47c.notion.site/Flyout-toolbox-9e798913012045218f577ef62e56a547?pvs=4)
-  - [Flyout toolbox에 동적 블록 생성하기 (DOM)](https://laced-riverbed-47c.notion.site/Flyout-toolbox-DOM-f329b63f9d2e4262a8f70eadfd3ea790?pvs=4)
-  - [plugin-typed-variable-modal 띄워보기](https://laced-riverbed-47c.notion.site/plugin-typed-variable-modal-71f7788491a0454c804509ca86bbc5ee?pvs=4)
-  - [Flyout toolbox에 동적 블록 생성하기 (svg)](https://laced-riverbed-47c.notion.site/Flyout-toolbox-svg-8ff41d9a4b3947b7817f0e281c426ba4?pvs=4)
+<details>
+<summary>J018_권나연</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">[나연] GitHub Projects 초기설정</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Github-8a96da04629b44b397a28a98731c0904?pvs=4">[나연] 협업을 위한 Github 설정</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-9e798913012045218f577ef62e56a547?pvs=4">[나연] Flyout toolbox에 커스텀 여부 파악하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-DOM-f329b63f9d2e4262a8f70eadfd3ea790?pvs=4">[나연] Flyout toolbox에 동적 블록 생성하기 (DOM)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/plugin-typed-variable-modal-71f7788491a0454c804509ca86bbc5ee?pvs=4">[나연] plugin-typed-variable-modal 띄워보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-svg-8ff41d9a4b3947b7817f0e281c426ba4?pvs=4">[나연] Flyout toolbox에 동적 블록 생성하기 (svg)</a></li>
+  </ul>
+</div>
+</details>
 
-- ### J189_이영재
-  - [Blockly 설치 및 사용법](https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4)
-  - [MongoDB란?](https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4)
-  - [MongoDB CRUD 쿼리 문법](https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4)
-  - [MongoDB 설치 및 연동하기 (for Windows)](https://laced-riverbed-47c.notion.site/MongoDB-for-Windows-ae24ff5411414e26b2eda5d68039ec4d?pvs=4)
-  - [Storybook 사용해보기](https://laced-riverbed-47c.notion.site/Storybook-f53b30dd756d447092a2190d26e84cd1?pvs=4)
-  - [tanstack-query를 알아보자](https://laced-riverbed-47c.notion.site/tanstack-query-3402301d64d444a682091bd5011e2c3b?pvs=4)
-  - [페이지네이션 종류](https://laced-riverbed-47c.notion.site/04f910077df344df84ade2520fba358b?pvs=4)
+<details>
+<summary>J189_이영재</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4">[영재] MongoDB란?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4">[영재] MongoDB CRUD 쿼리 문법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-for-Windows-ae24ff5411414e26b2eda5d68039ec4d?pvs=4">[영재] MongoDB 설치 및 연동하기 (for Windows)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-f53b30dd756d447092a2190d26e84cd1?pvs=4">[영재] Storybook 사용해보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/tanstack-query-3402301d64d444a682091bd5011e2c3b?pvs=4">[영재] tanstack-query를 알아보자</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/04f910077df344df84ade2520fba358b?pvs=4">[영재] 페이지네이션 종류</a></li>
+  </ul>
+</div>
+</details>
 
-- ### J190_이유진
-  - [Yarn Berry와 Pnpm 알아보기](https://laced-riverbed-47c.notion.site/Yarn-Berry-Pnpm-71c06df97d604f65b80b11de43f150ef?pvs=4)
-  - [VSCode storybook snippet](https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4)
-  - [개발 초기 세팅](https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4)
-  - [eslint 규칙을 어겨도 editor에 빨간 줄이 안 뜸](https://laced-riverbed-47c.notion.site/eslint-editor-48b49c2f196b41278d4f78e6eb03e848?pvs=4)
-  - [잠깐, eslint의 새로운 config 시스템에 대해 아시나요?](https://laced-riverbed-47c.notion.site/eslint-config-e2c3547be41e495285c1272a27aa5bc1?pvs=4)
-  - [패키지 버전관리 틸드(~)와 캐럿(^)](https://laced-riverbed-47c.notion.site/0aa982c7be784384a318126f9657757d?pvs=4)
-  - [엔트리 해체쇼](https://laced-riverbed-47c.notion.site/66a39677b9bf4900a7f198999d4fc77a?pvs=4)
-  - [커스텀 toolbox 만들기](https://laced-riverbed-47c.notion.site/toolbox-6f70906d35c0460590a2dbf1e5ac978d?pvs=4)
-  - [SVG 파헤치기](https://laced-riverbed-47c.notion.site/SVG-75ec759c9dcc42b1b1099bab47716039?pvs=4)
+<details>
+<summary>J190_이유진</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/Yarn-Berry-Pnpm-71c06df97d604f65b80b11de43f150ef?pvs=4">[유진] Yarn Berry와 Pnpm 알아보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook 
+snippet</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4">[유진] 개발 초기 세팅</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-editor-48b49c2f196b41278d4f78e6eb03e848?pvs=4">[유진] eslint 규칙을 어겨도 editor에 빨간 줄이 안 뜸</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-config-e2c3547be41e495285c1272a27aa5bc1?pvs=4">[유진] 잠깐, eslint의 새로운 config 시스템에 대해 아시나요?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/0aa982c7be784384a318126f9657757d?pvs=4">[유진] 패키지 버전관리 틸드(~)와 캐럿(^)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/66a39677b9bf4900a7f198999d4fc77a?pvs=4">[유진] 엔트리 해체쇼</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/toolbox-6f70906d35c0460590a2dbf1e5ac978d?pvs=4">[유진] 커스텀 toolbox 만들기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/SVG-75ec759c9dcc42b1b1099bab47716039?pvs=4">[유진] SVG 파헤치기</a></li>
+  </ul>
+</div>
+</details>
 
-- ### J252_최경일
-  - [prettier&eslint 설정하기](https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4)
-  - [react-youtube 에러 해결](https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4)
-  - [Storybook 입문 슈웃~](https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4)
-  - [기관 레포에서 Storybook 배포하기](https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4)
-  - [Blockly 커스텀](https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4)
-  - [검색하면 나오게 해줘잉~ (SEO)](https://laced-riverbed-47c.notion.site/SEO-13f77ba9a1b6807e898df1871e9f72bb?pvs=4)
-  - [Code 하이라이팅… (파싱 지옥…) (SEO)](https://laced-riverbed-47c.notion.site/Code-14f77ba9a1b680578ef2d06a68976d45?pvs=4)
+<details>
+<summary>J252_최경일</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">[경일] Storybook 입문 슈웃~</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">[경일] 기관 레포에서 Storybook 배포하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">[경일] Blockly 커스텀</a></li>
+<details>
+<summary>J018_권나연</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">[나연] GitHub Projects 초기설정</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Github-8a96da04629b44b397a28a98731c0904?pvs=4">[나연] 협업을 위한 Github 설정</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-9e798913012045218f577ef62e56a547?pvs=4">[나연] Flyout toolbox에 커스텀 여부 파악하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-DOM-f329b63f9d2e4262a8f70eadfd3ea790?pvs=4">[나연] Flyout toolbox에 동적 블록 생성하기 (DOM)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/plugin-typed-variable-modal-71f7788491a0454c804509ca86bbc5ee?pvs=4">[나연] plugin-typed-variable-modal 띄워보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-svg-8ff41d9a4b3947b7817f0e281c426ba4?pvs=4">[나연] Flyout toolbox에 동적 블록 생성하기 (svg)</a></li>
+  </ul>
+</div>
+</details>
 
-- ### J281_홍현지
-  - [gitccm](https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4)
-  - [스웨거는 express에게 불친절하다.](https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4)
-  - [엔트리는 어떻게 정보를 저장하는가](https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4)
-  - [docker 코드 해석과 수동 배포 방식](https://laced-riverbed-47c.notion.site/docker-42c725a845ad4d4bb99fb71de7522e17?pvs=4)
-  - [Blockly 클래스들을 이용한 Block 커스텀하기!](https://laced-riverbed-47c.notion.site/Blockly-Block-94e1e9651c6747ecbe75c6ccefb75444?pvs=4)
+<details>
+<summary>J189_이영재</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://palm-look-7f3.notion.site/Blockly-1325353358908070a18ffd6f9b9a5ed7?pvs=4">[영재] Blockly 설치 및 사용법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-85aeb2bcce8f4985af50342765f84421?pvs=4">[영재] MongoDB란?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-CRUD-6bd54f971f954d5c900f19f649363502?pvs=4">[영재] MongoDB CRUD 쿼리 문법</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/MongoDB-for-Windows-ae24ff5411414e26b2eda5d68039ec4d?pvs=4">[영재] MongoDB 설치 및 연동하기 (for Windows)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-f53b30dd756d447092a2190d26e84cd1?pvs=4">[영재] Storybook 사용해보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/tanstack-query-3402301d64d444a682091bd5011e2c3b?pvs=4">[영재] tanstack-query를 알아보자</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/04f910077df344df84ade2520fba358b?pvs=4">[영재] 페이지네이션 종류</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J190_이유진</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/Yarn-Berry-Pnpm-71c06df97d604f65b80b11de43f150ef?pvs=4">[유진] Yarn Berry와 Pnpm 알아보기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/VSCode-storybook-snippet-9b78b63e2bbb4ce6b541da2b986086fb?pvs=4">[유진] VSCode storybook 
+snippet</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/aa63057838cd43e48e11eec75af61fba?pvs=4">[유진] 개발 초기 세팅</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-editor-48b49c2f196b41278d4f78e6eb03e848?pvs=4">[유진] eslint 규칙을 어겨도 editor에 빨간 줄이 안 뜸</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/eslint-config-e2c3547be41e495285c1272a27aa5bc1?pvs=4">[유진] 잠깐, eslint의 새로운 config 시스템에 대해 아시나요?</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/0aa982c7be784384a318126f9657757d?pvs=4">[유진] 패키지 버전관리 틸드(~)와 캐럿(^)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/66a39677b9bf4900a7f198999d4fc77a?pvs=4">[유진] 엔트리 해체쇼</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/toolbox-6f70906d35c0460590a2dbf1e5ac978d?pvs=4">[유진] 커스텀 toolbox 만들기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/SVG-75ec759c9dcc42b1b1099bab47716039?pvs=4">[유진] SVG 파헤치기</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J252_최경일</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">[경일] prettier&eslint 설정하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">[경일] Storybook 입문 슈웃~</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">[경일] 기관 레포에서 Storybook 배포하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">[경일] Blockly 커스텀</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/SEO-13f77ba9a1b6807e898df1871e9f72bb?pvs=4">[경일] 검색하면 나오게 해줘잉~ (SEO)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Code-14f77ba9a1b680578ef2d06a68976d45?pvs=4">[경일] Code 하이라이팅… (파싱 지옥…)</a></li>
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J281_홍현지</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/docker-42c725a845ad4d4bb99fb71de7522e17?pvs=4">[현지] docker 코드 해석과 수동 배포 방식</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-Block-94e1e9651c6747ecbe75c6ccefb75444?pvs=4">[현지] Blockly 클래스들을 이용한 Block 커스텀하기!</a></li>
+  </ul>
+</div>
+</details>
+
+  </ul>
+</div>
+</details>
+
+<details>
+<summary>J281_홍현지</summary>
+<div markdown="1">
+<ul>
+    <li><a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">[현지] gitccm</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">[현지] 스웨거는 express에게 불친절하다.</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">[현지] 엔트리는 어떻게 정보를 저장하는가</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/docker-42c725a845ad4d4bb99fb71de7522e17?pvs=4">[현지] docker 코드 해석과 수동 배포 방식</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-Block-94e1e9651c6747ecbe75c6ccefb75444?pvs=4">[현지] Blockly 클래스들을 이용한 Block 커스텀하기!</a></li>
+  </ul>
+</div>
+</details>
+
 
 
 
