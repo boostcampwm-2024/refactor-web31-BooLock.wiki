@@ -2,32 +2,34 @@
 
 ```jsx
 {
-	"room_id": string,
-	"worksapce_state": {
-		"toolbox": string([{"id":int, "xml":string}]),
-		"canvas": string(xml),
+	"workspace_id": string,
+	"workspace_state": {
+        blocky에서 제공하는 save메서드를 통해 생성되는 데이터를 그대로 저장
 	},
-	"cssList":[
+	"css_list": [
 		{
-			"id": id,
-			"name": string (css클래스 이름),
-			"options":[
+			"class_name": string (css클래스 이름),
+			"option_list":[
 				{
-					"type":"font-size",
-					"value":12,
-					"avable":true,
+					"property" : string,
+					"value" : string,
+					"is_checked": boolean,
 				}
 			]
 		},
 	],
-	"thumnail": string,
+	"is_css_reset" : boolean,
+	"name": string,
+	"thumbnail": string,
 	"updated_at": string(date),
+	"image_list": Map<string,string>,
+	"image_map": Map<string,string>,
 }
 ```
 
 - api: get hoom List
 
-request body: 
+request body
 
 ```jsx
 {
