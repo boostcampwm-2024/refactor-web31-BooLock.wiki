@@ -5,9 +5,18 @@
     <li>🔧 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택</a></li>
     <li>💿 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/ERD">COLLECTION</a></li>
     <li>🍀 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
-
-
   </ul>
+
+<h1>🎨 디자인</h1>
+  <ul>
+    <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">피그마</a></li>
+  </ul>
+
+<h1>⭐ 팀 목표</h1>
+  <ul>
+    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
+  </ul>
+
 <h1>📖 BooLock위키</h1>
 
 - ### J018_권나연
@@ -65,15 +74,7 @@
     <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 코드 컨벤션</a></li>
   </ul>
 
-<h1>🎨 디자인</h1>
-  <ul>
-    <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">피그마</a></li>
-  </ul>
 
-<h1>⭐ 팀 목표</h1>
-  <ul>
-    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
-  </ul>
 
 []()
 
