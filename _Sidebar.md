@@ -202,8 +202,8 @@ snippet</a></li>
     <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
   </ul>
 
-<h1>📷 갤러리 [링크]</h1>
+<h1>📷 갤러리 </h1>
 <ul>
-  <li><a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">우리들의 기록</a>
+  <li><a href="https://laced-riverbed-47c.notion.site/5532b351db3244b495a66a0e0c95325d?v=5199eb113f1343029e838a23e3aae28e&pvs=4">우리들의 기록 [링크]</a>
 </ul>
 
