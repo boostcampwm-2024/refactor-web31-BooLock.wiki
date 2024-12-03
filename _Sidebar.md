@@ -8,11 +8,6 @@
     <li>🍀 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
   </ul>
 
-<h1>⭐ 팀 목표</h1>
-  <ul>
-    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
-  </ul>
-
 <h1>📖 BooLock위키</h1>
 
 <details>
@@ -201,6 +196,11 @@ snippet</a></li>
   </ul>
 </div>
 </details>
+
+<h1>⭐ 팀 목표</h1>
+  <ul>
+    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">v 1.0.0</a></li>
+  </ul>
 
 <h1>📷 갤러리</h1>
 <ul>
