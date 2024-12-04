@@ -37,7 +37,6 @@
     <li><a href="https://laced-riverbed-47c.notion.site/04f910077df344df84ade2520fba358b?pvs=4">[영재] 페이지네이션 종류</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Intersection-Observer-API-760fe149df0b45c98e1bb64371362246?pvs=4">[영재] Intersection Observer API란?</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/3e6f8c0b9ad849d495a0578131abf83c?pvs=4">[영재] 무한 스크롤 구현하기</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/Storybook-f53b30dd756d447092a2190d26e84cd1?pvs=4">[영재] Storybook 사용해보기</a></li>
   </ul>
 </div>
 </details>
