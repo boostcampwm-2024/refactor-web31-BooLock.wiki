@@ -4,7 +4,7 @@
   <thead>
     <tr>
       <th>팀원</th>
-      <th>문서</th>
+      <th>BooLock 위키</th>
     </tr>
   </thead>
   <tbody>
