@@ -3,9 +3,9 @@
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">홈 페이지</li>
   </ul>
 
-<h1>🏠 세부 기능</h1>
+<h1>🔍 세부 기능</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">세부 기능</li>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5">세부 기능</li>
   </ul>
 
 <h1>🚀 프로젝트</h1>
