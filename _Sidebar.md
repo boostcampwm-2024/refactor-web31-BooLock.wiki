@@ -9,7 +9,11 @@
     <li>🔧 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택</a></li>
     <li>💿 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/ERD">ERD</a></li>
     <li>🍀 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
+    <li>🅱️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Storybook">Storybook</a></li>
   </ul>
+
+
+
 
 <h1>⭐ 팀 목표</h1>
   <ul>
