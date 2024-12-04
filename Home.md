@@ -53,7 +53,9 @@
         - <a href="https://laced-riverbed-47c.notion.site/Storybook-f53b30dd756d447092a2190d26e84cd1?pvs=4">Storybook 사용해보기</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/tanstack-query-3402301d64d444a682091bd5011e2c3b?pvs=4">tanstack-query를 알아보자</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/Intersection-Observer-API-760fe149df0b45c98e1bb64371362246?pvs=4">Intersection Observer API란?</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/3e6f8c0b9ad849d495a0578131abf83c?pvs=4">무한 스크롤 구현하기</a>
+        - <a href="https://laced-riverbed-47c.notion.site/3e6f8c0b9ad849d495a0578131abf83c?pvs=4">무한 스크롤 구현하기</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/c9c792011a5040e98aa6a017c1a6b264?pvs=4">[영재] 사용자의 원치 않은 페이지 이탈 방지하기</a></li>
+
       </td>
     </tr>
     <tr>
