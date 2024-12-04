@@ -1,4 +1,7 @@
-<h1><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">🏠 Home</h1>
+<h1>🏠 Home</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">홈 페이지</li>
+  </ul>
 <h1>🚀 프로젝트</h1>
   <ul>
     <li>🤔 <a href="https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=5E6sy7sTZF02ImbT-0">기획 [링크]</a></li>
@@ -68,7 +71,12 @@ snippet</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">[경일] react-youtube 에러 해결</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">[경일] Storybook 입문 슈웃~</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">[경일] 기관 레포에서 Storybook 배포하기</a></li>
-    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">[경일] Blockly 커스텀</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/SEO-13f77ba9a1b6807e898df1871e9f72bb?pvs=4">[경일] 검색하면 나오게 해줘잉~ (SEO)</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">[경일] Blockly 커스텀 도전기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Code-14f77ba9a1b680578ef2d06a68976d45?pvs=4">[경일] Code 하이라이팅 직접 구현ㅎㅎ</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Lazy-Loading-15277ba9a1b68093b640eac82d4fcb0c?pvs=4">[경일] Lazy Loading</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/Lighthouse-15177ba9a1b6808cb650e968cb60f66b?pvs=4">[경일] 친절한 Lighthouse씨와 접근성 개선</a>
+</li>
 </ul>
 </div>
 </details>
