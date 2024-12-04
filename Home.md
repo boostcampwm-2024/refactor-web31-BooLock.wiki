@@ -87,7 +87,7 @@
         <a href="https://github.com/inhachoi">@inhachoi</a>
       </td>
       <td>
-        <p>저는 <strong>다른 사람 사용자 경험을 중요시하는 개발자</strong>입니다. <br>스타일 블록 커스텀, 코드 하이라이팅, Storybook 관리, Lighthouse 기반 최적화 업무를 맡았습니다.</p>
+        <p>저는 <strong>사용자 경험을 중요시하는 개발자</strong>입니다. <br>스타일 블록 커스텀, 코드 하이라이팅, Storybook 관리, Lighthouse 기반 최적화 업무를 맡았습니다.</p>
       </td>
     </tr>
     <tr>
@@ -100,7 +100,12 @@
         - <a href="https://laced-riverbed-47c.notion.site/Prettier-ESLint-13477ba9a1b680a68000eab333ae039c?pvs=4">prettier&eslint 설정하기</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/react-youtube-13677ba9a1b68080b82ee3e065d1dd30?pvs=4">react-youtube 에러 해결</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/Storybook-13877ba9a1b680bfb75fe9e3c8cb7a98?pvs=4">Storybook 입문 슈웃~</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">Storybook 배포하기</a>
+        - <a href="https://laced-riverbed-47c.notion.site/Storybook-13f77ba9a1b680cca2e5d14fa8c599c8?pvs=4">기관 레포에서 Storybook 배포하기</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/SEO-13f77ba9a1b6807e898df1871e9f72bb?pvs=4">검색하면 나오게 해줘잉~ (SEO)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Blockly-14077ba9a1b680ccafcbd5b3781bf390?pvs=4">Blockly 커스텀 도전기</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Code-14f77ba9a1b680578ef2d06a68976d45?pvs=4">Code 하이라이팅 직접 구현ㅎㅎ</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Lazy-Loading-15277ba9a1b68093b640eac82d4fcb0c?pvs=4">Lazy Loading</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Lighthouse-15177ba9a1b6808cb650e968cb60f66b?pvs=4">친절한 Lighthouse씨와 접근성 개선</a>
       </td>
     </tr>
     <tr>
