@@ -7,7 +7,7 @@
     <li>🤔 <a href="https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=5E6sy7sTZF02ImbT-0">기획 [링크]</a></li>
     <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">디자인 [링크]</a></li>
     <li>🔧 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택</a></li>
-    <li>💿 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/ERD">COLLECTION</a></li>
+    <li>💿 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/ERD">ERD</a></li>
     <li>🍀 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
   </ul>
 
