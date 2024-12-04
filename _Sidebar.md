@@ -2,6 +2,12 @@
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">홈 페이지</li>
   </ul>
+
+<h1>🏠 세부 기능</h1>
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">세부 기능</li>
+  </ul>
+
 <h1>🚀 프로젝트</h1>
   <ul>
     <li>🤔 <a href="https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=5E6sy7sTZF02ImbT-0">기획 [링크]</a></li>
