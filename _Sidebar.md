@@ -37,6 +37,7 @@
     <li><a href="https://laced-riverbed-47c.notion.site/04f910077df344df84ade2520fba358b?pvs=4">[영재] 페이지네이션 종류</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/Intersection-Observer-API-760fe149df0b45c98e1bb64371362246?pvs=4">[영재] Intersection Observer API란?</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/3e6f8c0b9ad849d495a0578131abf83c?pvs=4">[영재] 무한 스크롤 구현하기</a></li>
+    <li><a href="https://laced-riverbed-47c.notion.site/c9c792011a5040e98aa6a017c1a6b264?pvs=4">[영재] 사용자의 원치 않은 페이지 이탈 방지하기</a></li>
   </ul>
 </div>
 </details>
