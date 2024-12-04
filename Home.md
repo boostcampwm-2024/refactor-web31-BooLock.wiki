@@ -36,7 +36,7 @@
         <a href="https://github.com/lee0jae330">@lee0jae330</a>
       </td>
       <td>
-        <p>저는 <strong>문제해결을 즐기는 개발자</strong>입니다. 프로젝트에서 전반적인 CRUD와 워크스페이스 CSS 관련 기능을 구현했습니다.</p>
+        <p>저는 <strong>문제해결을 즐기는 개발자</strong>입니다. <br> 프로젝트에서 전반적인 CRUD와 워크스페이스 CSS 관련 기능을 구현했습니다.</p>
       </td>
     </tr>
     <tr>
