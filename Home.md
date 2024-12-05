@@ -30,12 +30,15 @@ BooLock Wiki에 방문해 주셔서 감사합니다 :) <br/>
         <img src="https://i.namu.wiki/i/qWyoh8nA_DcTuY4gqcmkFC2k5Sbn8D6yVCVRQHMhJD-eRYtugUDNg6jP-v0VqbnFdCjL4jYrepNXw9ey8ouFAA.webp" height="240" width="200"/>
       </td>
       <td>
-        - <a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">GitHub Projects 초기설정</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/Github-8a96da04629b44b397a28a98731c0904?pvs=4">협업을 위한 Github 설정</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-9e798913012045218f577ef62e56a547?pvs=4">Flyout toolbox에 커스텀 여부 파악하기</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-DOM-f329b63f9d2e4262a8f70eadfd3ea790?pvs=4">Flyout toolbox에 동적 블록 생성하기 (DOM)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/GitHub-Projects-582dfb9963c146019246367f6acee212?pvs=4">협업을 위한 Github 설정 (GitHub Projects)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Github-8a96da04629b44b397a28a98731c0904?pvs=4">협업을 위한 Github 설정 (repository)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-9e798913012045218f577ef62e56a547?pvs=4">Flyout toolbox 커스텀 여부 파악하기</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/plugin-typed-variable-modal-71f7788491a0454c804509ca86bbc5ee?pvs=4">plugin-typed-variable-modal 띄워보기</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-svg-8ff41d9a4b3947b7817f0e281c426ba4?pvs=4">Flyout toolbox에 동적 블록 생성하기 (svg)</a>
+        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-DOM-f329b63f9d2e4262a8f70eadfd3ea790?pvs=4">Flyout toolbox에 동적 블록 생성하기 (DOM)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-svg-8ff41d9a4b3947b7817f0e281c426ba4?pvs=4">Flyout toolbox에 동적 블록 생성하기 (svg)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Github-Github-Actions-5c18b009854d49a38d273f1123349733?pvs=4">협업을 위한 Github 설정 (Github Actions)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Flyout-toolbox-Block-0192cc24cc1f4f6fabe5f4ebd3f06366?pvs=4">Flyout toolbox 내 Block에 동작 추가하기</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/with-51679d3e288b485f9a0ea9068eb621f5?pvs=4">사용자 가이드 구현 with 코치마크</a>
       </td>
     </tr>
     <tr>
