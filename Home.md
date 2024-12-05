@@ -97,7 +97,7 @@ BooLock Wiki에 방문해 주셔서 감사합니다 :) <br/>
         <a href="https://github.com/inhachoi">@inhachoi</a>
       </td>
       <td>
-        <p>저는 <strong>사용자 경험을 중요시하는 개발자</strong>입니다. <br>스타일 블록 커스텀, 코드 하이라이팅, Storybook 관리, Lighthouse 기반 최적화 업무를 맡았습니다.</p>
+        <p>저는 <strong>사용자 경험을 중요시하는 개발자</strong>입니다. <br>CSS 스타일 블록 커스텀, 코드 하이라이팅, Storybook 관리, Lighthouse 기반 최적화 업무를 맡았습니다.</p>
       </td>
     </tr>
     <tr>
