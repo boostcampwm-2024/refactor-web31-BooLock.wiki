@@ -121,7 +121,7 @@ BooLock Wiki에 방문해 주셔서 감사합니다 :) <br/>
         <a href="https://github.com/Honghyeonji">@Honghyeonji</a>
       </td>
       <td>
-        <p>저는 <strong>다른 사람 사용자 경험을 중요시하는 개발자</strong>입니다. <br>인프라 구축 및 데브옵스 작업, Blockly를 활용한 블록 커스텀 작업을 맡았습니다.</p>
+        <p>저는 <strong>다양한 도전과 경험을 해보고 싶은 욕심 많은 개발자</strong>입니다. <br>인프라 구축 및 데브옵스 작업, Blockly를 활용한 블록 커스터마이징 작업을 맡았습니다.</p>
       </td>
     </tr>
     <tr>
@@ -134,7 +134,9 @@ BooLock Wiki에 방문해 주셔서 감사합니다 :) <br/>
         - <a href="https://laced-riverbed-47c.notion.site/gitccm-4e6311a455cc427f8e5f3798b04b8771?pvs=4">gitccm</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/express-ea250a4efbf94f8e816be833ed2f0e5a?pvs=4">스웨거는 express에게 불친절하다</a><br>
         - <a href="https://laced-riverbed-47c.notion.site/a04a9323741c4d57a108eb33dfd94a0a?pvs=4">엔트리는 어떻게 정보를 저장하는가</a><br>
-        - <a href="https://laced-riverbed-47c.notion.site/docker-42c725a845ad4d4bb99fb71de7522e17?pvs=4">docker 코드 해석과 수동 배포 방식</a>
+        - <a href="https://laced-riverbed-47c.notion.site/docker-42c725a845ad4d4bb99fb71de7522e17?pvs=4">docker 코드 해석과 수동 배포 방식</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Blockly-Block-ConstantProvider-94e1e9651c6747ecbe75c6ccefb75444?pvs=4">Blockly 클래스들을 이용한 Block 커스텀하기!(커스텀의 시작과 ConstantProvider의 발견편)</a><br>
+        - <a href="https://laced-riverbed-47c.notion.site/Blockly-Block-04247f79b03247b18ded7fa6d0dd73dd?pvs=4">Blockly 클래스들을 이용한 Block 커스텀하기!(블록 외부 그리기 편)</a>
       </td>
     </tr>
   </tbody>
