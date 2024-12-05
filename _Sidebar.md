@@ -128,6 +128,7 @@ snippet</a></li>
     <li><a href="https://www.figma.com/slides/dm7lcsoTlEVO95fhdzMl4L/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%A4%80%EB%B9%84?node-id=0-1&t=FkYDKwkpiAvgBpQf-1">2주차 발표</a></li>
     <li><a href="https://www.figma.com/deck/jmtDlrEgRIqXZzUiOE9ryN/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84?node-id=1-532&t=WpttvYTkMuNQqxVH-1">3주차 발표</a></li>
     <li><a href="https://www.figma.com/slides/MagMiI6CxUu7AU0jvZEbIo/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84?node-id=0-1&t=GgBayQOLqd5KQsov-1">4주차 발표</a></li>
+    <li><a href="https://www.figma.com/deck/2EAuOIRCEcJvKZkPzlboqz/5%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%A4%80%EB%B9%84?node-id=4078-531&node-type=canvas&viewport=-573%2C288%2C0.03&t=Ja75TDb6RYNRdT7P-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1">5주차 발표</a></li>
   </ul>
 
 
@@ -139,13 +140,6 @@ snippet</a></li>
     <li><a href="https://laced-riverbed-47c.notion.site/4-KPT-14677ba9a1b68074b2f2c79bebb3c7c8?pvs=4">4주차 회고</a>
     <li><a href="https://laced-riverbed-47c.notion.site/5-KPT-3e25b5650e174654b206acad962a00e8?pvs=4">5주차 회고</a>
 
-</ul>
-
-<h1>👩‍🏫 멘토링</h1>
-<ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%EB%A9%98%ED%86%A0%EB%A7%81-%E2%80%90-11.02">1주차 팀 멘토링</a>
-    <li><a href="https://laced-riverbed-47c.notion.site/2-787269f65fd8489c91366f7ce007d268?pvs=4">3주차 팀 멘토링</a>
-    <li><a href="https://laced-riverbed-47c.notion.site/3-320c8c4a700d4f4885efbe93b584ce9f?pvs=4">5주차 팀 멘토링</a>
 </ul>
 
 
