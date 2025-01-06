@@ -1,21 +1,21 @@
 <h1>🏠 Home</h1>
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">홈 페이지</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki">홈 페이지</li>
   </ul>
 
 <h1>🔍 세부 기능</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5">세부 기능</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5">세부 기능</li>
   </ul>
 
 <h1>🚀 프로젝트</h1>
   <ul>
     <li>🤔 <a href="https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=5E6sy7sTZF02ImbT-0">기획 [링크]</a></li>
     <li>✏️ <a href="https://www.figma.com/design/nv2pP4yUPGkdoaie2SHsfR/%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=p6YyOdp8GaHYAEL7-0">디자인 [링크]</a></li>
-    <li>🔧 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택</a></li>
-    <li>💿 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/ERD">DATA SCHEMA</a></li>
-    <li>🍀 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
-    <li>🅱️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Storybook">Storybook</a></li>
+    <li>🔧 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술 스택</a></li>
+    <li>💿 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/DATA-SCHEMA">DATA SCHEMA</a></li>
+    <li>🍀 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%F0%9F%8D%80-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">시스템 아키텍처</a></li>
+    <li>🅱️ <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Storybook">Storybook</a></li>
   </ul>
 
 
@@ -23,17 +23,17 @@
 
 <h1>⭐ 팀 목표</h1>
   <ul>
-    <li>✏️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">팀 목표</a></li>
+    <li>✏️ <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%E2%AD%90-%ED%8C%80-%EB%AA%A9%ED%91%9C">팀 목표</a></li>
   </ul>
 
 
 <h1>🤝 협업</h1>
   <ul>
-    <li>⛳ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%E2%9B%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
-    <li>🌳 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Git-%EC%A0%84%EB%9E%B5">Git 전략</a></li>
-    <li>✍️ <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF">Issue, PR 템플릿</a></li>
-    <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a></li>
-    <li>🔒 <a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 코드 컨벤션</a></li>
+    <li>⛳ <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%E2%9B%B3%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a></li>
+    <li>🌳 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Git-%EC%A0%84%EB%9E%B5">Git 전략</a></li>
+    <li>✍️ <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Issue,-PR-%ED%85%9C%ED%94%8C%EB%A6%BF">Issue, PR 템플릿</a></li>
+    <li>🔒 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a></li>
+    <li>🔒 <a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%5BFE---BE%5D-%EC%BB%A8%EB%B2%A4%EC%85%98">FE/BE 코드 컨벤션</a></li>
   </ul>
 
 
