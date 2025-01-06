@@ -8,6 +8,11 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5">세부 기능</li>
   </ul>
 
+<h1>🛠️ 리팩토링</h1>  
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81">세부 기능</li>
+  </ul>
+
 <h1>🚀 프로젝트</h1>
   <ul>
     <li>🤔 <a href="https://www.figma.com/board/Zt8JMYaOFZARLKknSNAdOY/%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EB%B3%B4%EB%93%9C?node-id=0-1&node-type=canvas&t=5E6sy7sTZF02ImbT-0">기획 [링크]</a></li>
