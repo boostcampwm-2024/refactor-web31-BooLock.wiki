@@ -5,5 +5,5 @@
 
 <h1>기존 위키</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">목표와 규칙</li>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">기존 위키</li>
   </ul>
