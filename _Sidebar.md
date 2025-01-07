@@ -6,6 +6,6 @@
 
 <h1>🌐 기존 서비스</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock">Github[링크]</li> 
-    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">Wiki[링크]</li>
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock">Github [링크]</li> 
+    <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">Wiki [링크]</li>
   </ul>
