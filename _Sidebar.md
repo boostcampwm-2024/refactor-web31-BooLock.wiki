@@ -6,7 +6,7 @@
 
 <h1>✍️ 문서화</h1>  
   <ul>
-    <li><a href="">이 곳에 개선 기록 예정</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Virtual-Scroll">Virtual Scroll</li>
   </ul>
 
 <h1> 📆 주차별 계획</h1>  
