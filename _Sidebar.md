@@ -12,8 +12,8 @@
 <h1> 📆 주차별 계획</h1>  
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/1%EF%B8%8F%E2%83%A3%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">1️⃣주차</li>
-    <li><a href="">2️⃣주차</li>
-    <li><a href="">3️⃣주차</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/2%EF%B8%8F%E2%83%A3-%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">2️⃣주차</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/3%EF%B8%8F%E2%83%A3-%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">3️⃣주차</li>
   </ul>
 
 <h1>🌐 기존 서비스</h1>  
