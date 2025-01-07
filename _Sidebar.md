@@ -1,8 +1,14 @@
 <h1>🛠️ 리팩토링</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki">홈</li>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EA%B7%9C%EC%B9%99">규칙</li>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EA%B3%84%ED%9A%8D">계획</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki">🏡홈 </li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EA%B7%9C%EC%B9%99">📍규칙 </li>
+  </ul>
+
+<h1> 📆 주차별 계획</h1>  
+  <ul>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EC%A3%BC%EC%B0%A8%EB%B3%84-%EA%B3%84%ED%9A%8D">1️⃣주차</li>
+    <li><a href="">2️⃣주차</li>
+    <li><a href="">3️⃣주차</li>
   </ul>
 
 <h1>🌐 기존 서비스</h1>  
