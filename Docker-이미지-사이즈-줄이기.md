@@ -13,26 +13,6 @@
 - 반면에, backend는 base 이미지에 있는 파일들을 그대로 가져오고, 라이브러리들이 깔려있는 상태 그대로 배포가 된 상태라 사이즈가 631MB로 큰 편이다.
     - 물론 백엔드는 프론트엔드처럼 정적파일을 만들어 배포할 수 없고, 동작하기 위해선 라이브러리가 필요하기에 사이즈가 큰 것은 어쩔 수 없다.
     - 허나 비교적 종속성이 복잡하지 않고 단순한 서버 라이브러리인 node.js+express로 개발하였고, 백엔드 규모 자체도 크지 않은 프로젝트이기에 적정 사이즈는 200~400MB 사이라고 생각하였기에 줄일 필요가 있다고 생각했다.
-
-    
-    ```dockerfile
-    FROM base-image AS backend-build
-    
-    WORKDIR /app/apps/server
-    
-    COPY ./apps/server .
-    COPY --from=base-image /app/packages /app/packages
-    
-    RUN pnpm install --offline --frozen-lockfile
-    RUN pnpm swagger-auto
-    RUN pnpm run build
-    
-    CMD ["pnpm", "run", "start"]
-    ```
-    
-
-    - 이전의 코드를 보면 배포에서는 필요 없는 swagger 명령어도 사용하고 있고, run build를 해놓고 막상 cmd 실행 명령어는 run start로 해뒀다. *~~(진짜 바본가?)~~*
-        - build로 만들어진 dist 파일을 실행할 때 계속 오류가 났었고, 프로젝트의 완성이 급했기에 이렇게 정리도 제대로 안 한 상태로 배포를 해두고 있었던 것이다…
     - **도커 사이즈를 줄일 수 있는 방법을 알아보고 백엔드 사이즈를 400MB대로 줄이는 것을 목표로 한다.**
 
 ## Docker 이미지 사이즈 줄이는 방법
