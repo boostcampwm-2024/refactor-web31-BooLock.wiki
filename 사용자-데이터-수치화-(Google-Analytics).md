@@ -1,9 +1,3 @@
-<aside>
-💡
-
-목차
-
-</aside>
 
 ## 1️⃣ 문제 식별
 
@@ -12,6 +6,8 @@
 하지만, 이를 실제 지인들을 대상으로 테스트했기 때문에 정확한 데이터를 기록하거나 분석하지 못했다.
 
 이에 따라 유입 경로, 이탈률, 사용 빈도가 높은 페이지 등 **사용자 행동 데이터를 기반으로 정확한 수치**를 분석할 필요가 있다는 점을 느낌.
+
+<br/>
 
 ## 2️⃣ 관련 CS 지식 분석
 
@@ -23,7 +19,8 @@
 
 ### ✏️ **Google Analytics (GA)**
 
-![img1.daumcdn.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/8b341d04-df32-48d9-a238-2ed8d1e2871e/img1.daumcdn.png)
+![1](https://github.com/user-attachments/assets/cae7cb8a-8e1f-44be-94a9-b73f3f6f1d78)
+
 
 - 주요 목적: 데이터를 추적하고 저장하며 웹사이트에 대한 보고서를 생성.
 - 사이트에서 상호작용이 발생하면 데이터를 GA로 보낸다.
@@ -35,7 +32,8 @@
 
 ### ✏️ Google Tag Manager (GTM)
 
-![img1.daumcdn.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/a0426d68-4aea-40b7-858a-6cac530447a3/img1.daumcdn.png)
+![2](https://github.com/user-attachments/assets/5e0406ed-746d-4fb4-bfa0-67caf45cf252)
+
 
 - GTM 스크립트 삽입 후, GA(여러 툴)를 연결한다.
 - 여러 툴을 관리할 수 있게 해주는 중간 다리 역할
@@ -56,6 +54,8 @@
 > **결론: 난 GA만 사용했다. 한 사이트 대상으로만 할 것이기 때문.**
 > 
 
+<br/>
+
 ## 3️⃣ 가설 수립 및 검증 계획
 
 ### ✏️ GA 구현 방법
@@ -75,7 +75,7 @@
 
 - 해당 코드를 `index.html`의 `<head>` 요소에 넣으면 된다
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/fc5b3456-166e-4b55-89fd-01d438eb6f16/image.png)
+![3](https://github.com/user-attachments/assets/d7a12f3a-339d-44e2-80f0-425715f9d63a)
 
 - 첫 페이지 로드에 `js?id=트래킹ID` 이 로드되는 것을 확인 할 수 있다.
 
@@ -137,13 +137,16 @@ gtag('config', 'G-SMXGZQRD0S');
 - `gtag('config', 'G-SMXGZQRD0S')` 설정은 기본적으로 페이지 URL과 제목을 자동으로 수집한다.
 - 리액트 라우터에서 URL이 변경되면 GA는 새로운 페이지 데이터를 전송한다.
 
+<br/>
+
 ## 4️⃣ 데이터 기반 기록과 지속적 개선
 
 ### ✏️ 실제 측정 데이터
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/f7cec0f0-89b6-4632-a843-53f88a9060da/image.png)
+![4](https://github.com/user-attachments/assets/05222580-bf12-4398-b873-b2233d4c26ee)
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/3d366444-43be-4995-9fa6-8d9d9bca0095/image.png)
+![5](https://github.com/user-attachments/assets/b9b8961b-bd53-4c26-a391-32a0136ad88a)
+
 
 - 일부 주요 기능들
     - 최근 사용자
@@ -155,11 +158,12 @@ gtag('config', 'G-SMXGZQRD0S');
 
 ### ✏️ 팀원들과 GA 데이터 공유
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/c2b98ccb-7fda-425a-abc2-58707ee3fcdd/image.png)
+![6](https://github.com/user-attachments/assets/b562e42e-c39d-4f2d-beb0-09bf70af62d5)
+
 
 - Google Analytics 설정 → 계정 → 계정 엑세스 관리 → 팀원 gmail 추가
 - 팀원분은 구글 로그인 후 공유한 링크를 들어가면 됩니당
-- https://analytics.google.com/analytics/web/#/p469558198/reports/reportinghub?params=_u..nav%3Dmaui
+- [GA 보고서](https://analytics.google.com/analytics/web/#/p469558198/reports/reportinghub?params=_u..nav%3Dmaui)
 
 ### ✏️ 참여율, 이탈률
 
@@ -171,7 +175,9 @@ gtag('config', 'G-SMXGZQRD0S');
 - 이탈률은 참여하지 않은 세션의 비율.
 - EX) 예를 들어 사용자가 웹사이트를 방문하고 10초 미만 동안 콘텐츠를 읽은 다음 나갔습니다. 사용자는 웹사이트에 머무는 동안 이벤트를 트리거하거나 다른 페이지를 방문하지 않았습니다.이 경우에는 사용자가 참여 세션의 어떤 기준과도 일치하지 않기 때문에(세션이 10초 미만이고 주요 이벤트가 발생하지 않았으며, 페이지 조회 또는 화면 조회가 2회 이상 발생하지 않음) 세션은 참여 세션으로 집계되지 않습니다. 이 세션이 웹사이트의 유일한 세션인 경우 참여율은 0%, 이탈률은 100%가 됩니다.
 
+<br/>
+
 **🌐 참고 자료**
 
-- https://developers.google.com/analytics?hl=ko
-- https://support.google.com/analytics/answer/12195621?hl=ko
+- [Google Analytics](https://developers.google.com/analytics?hl=ko)
+- [[GA4] 참여율 및 이탈률 - 애널리틱스 고객센터](https://support.google.com/analytics/answer/12195621?hl=ko)
