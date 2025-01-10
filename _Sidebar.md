@@ -4,7 +4,7 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%EA%B7%9C%EC%B9%99">📍규칙 </li>
   </ul>
 
-<h1>✍️ 문서화</h1>  
+<h1>✍️ 개선 기록</h1>  
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Virtual-Scroll">Virtual Scroll</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%A4%84%EC%9D%B4%EA%B8%B0">Docker 이미지 사이즈 줄이기</li>
