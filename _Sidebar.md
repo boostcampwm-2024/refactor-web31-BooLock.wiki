@@ -6,7 +6,7 @@
 
 <h1>✍️ 개선 기록</h1>  
   <ul>
-    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Virtual-Scroll%EC%9D%B4%EB%9E%80%3F-(feat.-React)">Virtual Scroll</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Virtual-Scroll%EC%9D%B4%EB%9E%80%3F-(feat.-React)">Virtual Scroll이란? (feat. React)</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%A4%84%EC%9D%B4%EA%B8%B0">Docker 이미지 사이즈 줄이기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/GA%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%B9%98%ED%99%94%ED%95%98%EA%B8%B0">GA로 사용자 데이터 수치화하기</li>
 
