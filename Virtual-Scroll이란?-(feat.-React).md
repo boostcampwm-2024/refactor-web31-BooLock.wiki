@@ -6,10 +6,9 @@ virtual scroll은 scroll이 있는 요소에서 사용자가 볼 수 있는 view
 
 즉, 10만 개의 데이터를 렌더링 하기 위해 DOM에 10만 개의 노드를 추가하면 Call Stack size error가 발생할 것이다.
 
+![예시1](https://velog.velcdn.com/images/lee0jae330/post/0d5babd4-adf9-486e-8ac4-970c79d36b48/image.png)
 
-![image (28)](https://github.com/user-attachments/assets/5d92ac31-46dc-4c6a-b07b-9cdfa53ab05a)
-
-![image (29)](https://github.com/user-attachments/assets/c08d15ef-6faa-4d0a-a10a-d1b0321e82fb)
+![예시2](https://velog.velcdn.com/images/lee0jae330/post/068a9ef9-e284-406f-8d00-efac1f78c67c/image.png)
 
 
 위 사진은 약 400개 정도의 데이터를 렌더링한 사진이다.
@@ -20,7 +19,8 @@ virtual scroll은 scroll이 있는 요소에서 사용자가 볼 수 있는 view
 
 # Virtual Scroll 구현하기
 
-![image (30)](https://github.com/user-attachments/assets/a1974ee7-cf7a-44c4-a4e2-c98bf1c85a7c)
+![](https://velog.velcdn.com/images/lee0jae330/post/657f5436-3a10-4c71-bc04-7840ef57d013/image.png)
+
 
 - 전체 요소
     - 전체 데이터 높이만큼의 비어있는 박스 영역
@@ -82,58 +82,15 @@ virtual scroll은 scroll이 있는 요소에서 사용자가 볼 수 있는 view
     };
     
     ```
-
-
-
+    
+![](https://velog.velcdn.com/images/lee0jae330/post/c318cac9-cf51-44e0-8b60-31bee24c5ffc/image.png)
 
 
 1000개의 요소가 전부 DOM에 추가된 것을 볼 수 있다.
 
 lighthouse 점수는 다음과 같다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/59ad29b7-f64d-460a-b0e4-e8b72aef0c24/ba070c52-4ca9-4d80-9d87-1f4b24d57a02/image.png)
-
-이제 가상 스크롤을 적용해보자
-
-### 가상 스크롤을 적용한 코드
-
-### 1. 스크롤 위치 확인
-
-가상 스크롤을 구현하기 위해서 가장 먼저 알아야 하는 것은 현재 스크롤이 어디에 위치하고 있는지 확인하는 것임
-
-현재 스크롤 위치를 확인하기 위해서 scroll Event를 window 객체에 추가해보자.
-
-스크롤의 위치는 `window.scrollY`를 통해 알 수 있다.
-
-- 코드
-    
-    ```tsx
-    const [scrollPosition, setScrollPosition] = useState<number>(0);
-    	
-    const onScroll = () => {
-        setScrollPosition(window.scrollY);
-    };
-    
-    useEffect(() => {
-    	window.addEventListener("scroll", onScroll);
-    	return () => {
-    		window.removeEventListener("scroll", onScroll);
-    	}
-     },[]);
-    
-    //디버깅용 코드
-    useEffect(() => {
-    	console.log(scrollPosition);
-    },[scrollPosition])
-    ```
-    
-![image (31)](https://github.com/user-attachments/assets/c9dfee42-466b-494d-8c00-8529b0b62f99)
-
-1000개의 요소가 전부 DOM에 추가된 것을 볼 수 있다.
-
-lighthouse 점수는 다음과 같다.
-
-![image (32)](https://github.com/user-attachments/assets/b975b915-fcaa-4d0b-8c04-681842934555)
+![](https://velog.velcdn.com/images/lee0jae330/post/977c32f7-8f11-499e-b59d-52fccd686580/image.png)
 
 
 이제 가상 스크롤을 적용해보자
@@ -168,7 +125,8 @@ lighthouse 점수는 다음과 같다.
     },[scrollPosition])
     ```
     
-![ViteReactTS-Chrome2025-01-0714-33-20-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/7c659586-a4fe-46a5-b0c4-c13addb2736b)
+
+![](https://velog.velcdn.com/images/lee0jae330/post/ff3520dc-dfe6-4e1a-a201-3d832c045a11/image.gif)
 
 
 scroll 위치가 잘 설정되었음을 확인할 수 있다.
@@ -211,8 +169,7 @@ scroll 위치가 잘 설정되었음을 확인할 수 있다.
     ```
     
 
-
-![ViteReactTS-Chrome2025-01-0714-40-16-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/5120cc9e-d0b2-4cd5-908d-e78a580e0bbb)
+![](https://velog.velcdn.com/images/lee0jae330/post/1fee1a64-7420-46f4-95d5-b4f3dcc0bb1b/image.gif)
 
 
 ### 2. 현재 창의 크기 확인하기
@@ -223,11 +180,11 @@ scroll 위치가 잘 설정되었음을 확인할 수 있다.
 
 현재 창의 크기를 확인하는 방법은 `window.innerWidth`, `window.innerHeight` 로 확인할 수 있다.
 
-이때 현재 창의 높이만 알면 되기 때문에 window.innerHeight만 활용하도록 하면 된다.
+이때 현재 창의 높이만 알면 되기 때문에 `window.innerHeight`만 활용하도록 하면 된다.
 
 또한 브라우저의 크기는 사용자가 임의로 바꿀 수 있기 때문에 `resize` 이벤트를 통해 브라우저 창의 크기를 동적으로 설정할 수 있게 한다.
 
-이때도 마찬가지로 브라우저의 창 크기를 조절하는 동안 resize 이벤트가 발생하여 `window.innerHeight` 값을 계속 계산하므로 디바운싱을 적용하여 코드를 작성했다.
+이때도 마찬가지로 브라우저의 창 크기를 조절하는 동안 `resize` 이벤트가 발생하여 `window.innerHeight` 값을 계속 계산하므로 디바운싱을 적용하여 코드를 작성했다.
 
 - 코드
     
@@ -255,18 +212,16 @@ scroll 위치가 잘 설정되었음을 확인할 수 있다.
     ```
     
 
-<aside>
-💡
 
-쓰로틀링 (throttle) : 이벤트가 발생하고서 일정 주기마다 이벤트가 발생되도록 하는 기법
+>💡
+> 쓰로틀링 (throttle) : 이벤트가 발생하고서 일정 주기마다 이벤트가 발생되도록 하는 기법
+> 디바운스 (debounce) : 똑같은 이벤트가 발생할 때 마지막 이벤트만 인식하도록 하는 기법
 
-디바운스 (debounce) : 똑같은 이벤트가 발생할 때 마지막 이벤트만 인식하도록 하는 기법
 
-</aside>
 
 ### 3. 렌더링할 전체 요소의 크기 구하기
 
-![image (27)](https://github.com/user-attachments/assets/4a2957ca-8347-4a9c-a09d-b98e37a0d016)
+![](https://velog.velcdn.com/images/lee0jae330/post/ffca1ed9-3edf-4eeb-ad90-859d50a2fcd3/image.png)
 
 이제 전체 요소의 크기를 구하자
 
@@ -310,8 +265,7 @@ i는 `scrollY / 렌더링할 요소의 높이`로 구할 수 있다.
 
 아래 사진을 보면 쉽게 이해할 수 있을 것이다.
 
-![image (29)](https://github.com/user-attachments/assets/82adb1d7-22b6-4e15-84c4-034afcebd960)
-
+![](https://velog.velcdn.com/images/lee0jae330/post/b3e8df6e-59ce-4ea8-a361-ea2a14446b9d/image.png)
 
 
 렌더링할 요소의 높이 : 40
@@ -324,7 +278,7 @@ i = 10 / 40  = 0
 
 아래의 경우, 몇 번째 요소가 i번째 요소일까?
 
-![image (30)](https://github.com/user-attachments/assets/b8ecb348-8988-4b13-b31d-753b73b55ed3)
+![](https://velog.velcdn.com/images/lee0jae330/post/6ac9ea25-06e6-4186-bbf6-c8f0c69309c9/image.png)
 
 
 340 / 40 = 8
@@ -365,7 +319,7 @@ i = 10 / 40  = 0
 
 이런 경우를 방지하기 위해 nodePadding 여분의 요소를 렌더링할 요소의 위아래에 미리 렌더링 해놓는 것이다.
 
-![image (31)](https://github.com/user-attachments/assets/41239942-2b7c-4249-8c3c-0c4ca80e36de)
+![](https://velog.velcdn.com/images/lee0jae330/post/d1041dfe-31e6-422f-9bfd-8ff9968b2dac/image.png)
 
 
 이때 nodePadding을 추가하면 렌더링할 요소의 시작 인덱스를 계산하는 법이 조금 바뀐다.
@@ -412,48 +366,26 @@ const [data, setData] = useState<JSX.Element[]>();
 
 하지만 새롭게 렌더링되는 요소는 컨테이너(전체 요소)의 맨 위에 렌더링 된다.
 
-0~9번
-
-10~19번
-
-0 10
-
-1 11
-
-2 12
-
-3 13
-
-4
-
-5
-
-6
-
 사용자 스크롤 위치에 따라 요소가 실제 데이터 배열의 올바른 위치에 나타나야 하는데 이는 큰 불편함을 초래할 것이다.
 
-![image (32)](https://github.com/user-attachments/assets/6522f98b-9a0c-412c-a75a-1d667c709318)
+![](https://velog.velcdn.com/images/lee0jae330/post/cd2cf7ca-c40c-40b3-bb4f-98e710483ea1/image.png)
 
 
 실제 렌더링 된 요소에 아무런 이동 처리를 하지 않는 경우 다음과 같이 스크롤의 위치에 맞게 요소들이 렌더링 되어야 하는데, 스크롤 위치와 렌더링 위치가 맞지 않아 문제가 발생함을 알 수 있다.
 
-![ViteReactTS-Chrome2025-01-0803-21-58-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/6187ab3a-7896-4879-8f5c-d308e0a9ad85)
+![](https://velog.velcdn.com/images/lee0jae330/post/053bc1f9-0277-4af8-bfaf-162699c3b294/image.gif)
 
 
 이런 문제를 해결하기 위해 렌더링 되는 요소를 스크롤 위치에 맞게 화면에 올바른 위치로 이동시켜야 한다.
 
 이 때 활용할 수 있는 방식은 `position: absolute; top : ~~px~~` ,  `transform : translateY(px)` 등이 있을 것이다.
 
-이 중에서 transform : translateY 속성을 활용하여 이동 처리를 할 것이다.
+이 중에서 `transform : translateY` 속성을 활용하여 이동 처리를 할 것이다.
 
-<aside>
-💡
+> 💡
+> transform : translateY 속성을 활용하는 이유?
+>요소를 수직 방향으로 이동 시키는 이유도 있지만, GPU 가속을 활용하기 때문에 absolute를 활용한 위치 조정보다 성능이 좋기 때문이다.
 
-transform : translateY 속성을 활용하는 이유?
-
-요소를 수직 방향으로 이동 시키는 이유도 있지만, GPU 가속을 활용하기 때문에 absolute를 활용한 위치 조정보다 성능이 좋기 때문이다.
-
-</aside>
 
 이동해야할 거리는 다음과 같이 구할 수 있다.
 
@@ -463,8 +395,7 @@ transform : translateY 속성을 활용하는 이유?
 
 TotalElement 컨테이너 위에서 5 * 50 = 250 px 만큼 아래로 내려와야 스크롤 위치에 맞는 정확한 위치로 이동할 수 있는 것이다.
 
-![ViteReactTS-Chrome2025-01-0803-38-23-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/81b918e0-87de-4de3-a6ac-3690c69d36bb)
-
+![](https://velog.velcdn.com/images/lee0jae330/post/a44ffe7c-35d6-4f8f-9389-b41df2347392/image.gif)
 
 
 렌더링 된 요소의 이동처리까지 적용했을 때 동작 화면이다.
@@ -473,19 +404,18 @@ TotalElement 컨테이너 위에서 5 * 50 = 250 px 만큼 아래로 내려와�
 
 ### 구현 결과
 
-https://codesandbox.io/p/sandbox/virtual-scroll-cdwprx
+!codesandbox[cdwprx?view=editor+%2B+preview]
 
 **lighthouse 점수**
 
 가상스크롤 적용 전
 
-![image (33)](https://github.com/user-attachments/assets/161cc011-8ad0-4bfe-b8ee-95e96d9938cb)
+![](https://velog.velcdn.com/images/lee0jae330/post/f61e0ab4-a147-459e-85b1-a2e1c0faaa2e/image.png)
 
 
 가상 스크롤 적용 후
 
-![image (34)](https://github.com/user-attachments/assets/70c32dbf-03eb-46a1-90d0-c7f2b317f6e7)
-
+![](https://velog.velcdn.com/images/lee0jae330/post/3ee54e0b-3a12-41bb-9c89-ed400e79abef/image.png)
 
 
 # 참고
