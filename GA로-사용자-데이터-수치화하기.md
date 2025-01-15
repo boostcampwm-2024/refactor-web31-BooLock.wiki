@@ -149,8 +149,7 @@ gtag('config', 'G-SMXGZQRD0S');
 
 ![image](https://github.com/user-attachments/assets/10be5c5d-e862-4d93-989c-b237085b8026)
 
-![image](https://github.com/user-attachments/assets/9034042b-ce9b-41b7-9616-71d1c32c8be8)
-
+![](https://velog.velcdn.com/images/chlruddlf73/post/f2292fff-cde4-4a7e-acd3-a69419010448/image.png)
 
 
 
@@ -170,7 +169,7 @@ gtag('config', 'G-SMXGZQRD0S');
 
 - Google Analytics 설정 → 계정 → 계정 엑세스 관리 → 팀원 gmail 추가
 - 팀원분은 구글 로그인 후 공유한 링크를 들어가면 됩니당
-- [GA 보고서](https://analytics.google.com/analytics/web/#/p469558198/reports/reportinghub?params=_u..nav%3Dmaui)
+
 
 ### ✏️ 참여율, 이탈률
 
