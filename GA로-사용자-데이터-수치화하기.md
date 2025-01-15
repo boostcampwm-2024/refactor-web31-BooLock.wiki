@@ -145,7 +145,8 @@ gtag('config', 'G-SMXGZQRD0S');
 
 ![4](https://github.com/user-attachments/assets/05222580-bf12-4398-b873-b2233d4c26ee)
 
-![5](https://github.com/user-attachments/assets/b9b8961b-bd53-4c26-a391-32a0136ad88a)
+![image](https://github.com/user-attachments/assets/fee0165e-f2a1-4b10-bfc9-6bde389a995f)
+
 
 
 - 일부 주요 기능들
