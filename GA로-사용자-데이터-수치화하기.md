@@ -141,11 +141,17 @@ gtag('config', 'G-SMXGZQRD0S');
 
 ## 4️⃣ 데이터 기반 기록과 지속적 개선
 
-### ✏️ 실제 측정 데이터
+### ✏️ 실제 개요
 
 ![4](https://github.com/user-attachments/assets/05222580-bf12-4398-b873-b2233d4c26ee)
 
-![image](https://github.com/user-attachments/assets/fee0165e-f2a1-4b10-bfc9-6bde389a995f)
+### ✏️ 보고서 개요
+
+![image](https://github.com/user-attachments/assets/10be5c5d-e862-4d93-989c-b237085b8026)
+
+![image](https://github.com/user-attachments/assets/9034042b-ce9b-41b7-9616-71d1c32c8be8)
+
+
 
 
 
@@ -167,6 +173,12 @@ gtag('config', 'G-SMXGZQRD0S');
 - [GA 보고서](https://analytics.google.com/analytics/web/#/p469558198/reports/reportinghub?params=_u..nav%3Dmaui)
 
 ### ✏️ 참여율, 이탈률
+
+![image](https://github.com/user-attachments/assets/5fa95abd-b105-4a56-8a9b-65376cd6a346)
+
+- 홈 페이지의 참여율은 71.9%, 작업 공간 페이지의 참여율은 82.4$ 인 것을 확인할 수 있다.
+
+- 이탈률은 `100% - 참여율` 이다
 
 - 참여 세션은 다음 기준 중 하나를 충족하는 세션입니다.
     - 10초 이상 지속됨
