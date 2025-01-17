@@ -10,6 +10,8 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AC%EC%9D%B4%EC%A6%88-%EC%A4%84%EC%9D%B4%EA%B8%B0">Docker 이미지 사이즈 줄이기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/GA%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%B9%98%ED%99%94%ED%95%98%EA%B8%B0">GA로 사용자 데이터 수치화하기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Mixpanel%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%ED%8C%A8%ED%84%B4-%EB%B6%84%EC%84%9D">Mixpanel을 활용한 사용자 행동 패턴 분석</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/HTTP-1.1-%E2%86%92-2.0-%E2%86%92-3.0-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0">HTTP 1.1 → 2.0 → 3.0 개선하기</li>
+
 
   </ul>
 
