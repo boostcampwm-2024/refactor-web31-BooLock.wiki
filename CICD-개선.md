@@ -357,7 +357,7 @@ services:
 ```
 
 - deploy 과정에서, 로컬 내에서 이미지를 빌드해서 사용하는 것이 아니라 hub에서 pull 받아와 바로 사용하는 것이기 때문에 빌드할 때 걸리는 시간은 **22초**밖에 안된다.
-    - 위 [[로컬 deploy 버전](https://www.notion.so/CICD-202e6df14c184d67a448e2d69ddd886b?pvs=21)](https://www.notion.so/CICD-202e6df14c184d67a448e2d69ddd886b?pvs=21)은 레이어 캐시가 되기에 11초밖에 안 걸린 것이지, 캐싱할 수 없다면 빌드 시간은 원래 총 **67초**가량 걸린다.
+    - 위 [로컬 deploy 버전](https://www.notion.so/CICD-202e6df14c184d67a448e2d69ddd886b?pvs=21)은 레이어 캐시가 되기에 11초밖에 안 걸린 것이지, 캐싱할 수 없다면 빌드 시간은 원래 총 **67초**가량 걸린다.
 - docker hub에 올릴 이미지를 빌드하고 push하는 시간(build 과정)은 **1분 28초**가 걸렸다. (deploy에서 걸리던 빌드 시간이 여기서 적용되는 듯..)
 - 해당 워크플로우는 build 과정에서 캐싱을 할 수 없다. (github actions의 워크플로우는 기본적으로 cicd를 돌리는 os 환경이 리셋되니)
     
@@ -504,7 +504,7 @@ jobs:
 ![image](https://github.com/user-attachments/assets/d1f96081-156d-40d5-9fc6-205da0c49a47)
 
 - 그래서 이런 오류가 계속 떴었다.
-- 결국, 캐싱하는 방법이 registry타입 뿐 아니라 gha타입도 존재한다는 걸 [[공식문서](https://docs.docker.com/build/cache/backends/gha/)](https://docs.docker.com/build/cache/backends/gha/)에서 확인하였고 이를 활용하기로 하였다.
+- 결국, 캐싱하는 방법이 registry타입 뿐 아니라 gha타입도 존재한다는 걸 [공식문서](https://docs.docker.com/build/cache/backends/gha/)에서 확인하였고 이를 활용하기로 하였다.
 
 ```yaml
       - name: Build and Push Frontend Image
