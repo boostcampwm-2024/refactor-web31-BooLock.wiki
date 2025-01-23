@@ -12,6 +12,7 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/Mixpanel%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%ED%8C%A8%ED%84%B4-%EB%B6%84%EC%84%9D">Mixpanel을 활용한 사용자 행동 패턴 분석</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/HTTP-1.1-%E2%86%92-2.0-%E2%86%92-3.0-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0">HTTP 1.1 → 2.0 → 3.0 개선하기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/CICD-%EA%B0%9C%EC%84%A0">CICD 개선</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%E2%80%9CCode-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85%E2%80%9D-%EC%BD%94%EB%93%9C-%ED%92%88%EC%A7%88-%EA%B0%9C%EC%84%A0">“Code 하이라이팅” 코드 품질 개선</li>
 
   </ul>
 
