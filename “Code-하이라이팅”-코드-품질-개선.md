@@ -1,3 +1,8 @@
+> [ 참고 ] <br/>
+> 기존 프로젝트 구조는 FSD이지만, 코드 하이라이팅 관련 코드들은 따로 shared에 분리하여 다른 폴더에 가져다 붙이기만 해도 동작할 수 있게 하려는 목표로 구조를 짜고 구성하였습니다.
+
+<br/>
+
 <html>
 <body>
 <!--StartFragment--><h2>🍀 왜 개선하나요?</h2>
@@ -158,19 +163,25 @@
 <p>처음 코드를 짤때는  CodeViewer 컴포넌트를 상단에 두고 밑의 하위 2개의 컴포넌트(LineNumbers, CodeContent)를 불러오는 구조를 이뤘다.</p>
 <p>하지만, <code>CodeViewer</code> → <code>CodeContent</code> 이렇게 <strong>Props Drilling</strong> 이 되는 문제가 있었다.</p>
 <p>기존 <code>CodeViewer.tsx</code></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/d476fc86-ea16-4f28-a41e-e6800e35e149/image.png" alt="image.png"></p>
+
+![image](https://github.com/user-attachments/assets/65e56369-5a9d-42e9-84bc-304451ea8636)
+
 <ul>
 <li>위 사진을 보면 selectedBlockLength, selectedBlockStartLine, selectedBlockType 이 3개 속성을 <code>CodeContent</code> 컴포넌트로 보낸다.</li>
 </ul>
 <p>기존 <code>CodeContent.tsx</code></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/bf2ffbfa-ca14-4933-9644-712830ee7e58/image.png" alt="image.png"></p>
+
+![image (37)](https://github.com/user-attachments/assets/d65b04e2-bef2-4df0-85bf-eecba50103ea)
+
 <ul>
 <li>위에서 받아온 3개 속성이 getClassNames 함수 변수로 그대로 다시 들어간다.</li>
 <li>Props Drilling이다. 이는 부모 컴포넌트와 자식 컴포넌트 사이에 결합도가 생겼다는 표시이다.\</li>
 <li>그래서 이걸 굳이 2개의 컴포넌트로 나누지 않고 CodeContent 부분을 부모 컴포넌트로 올려서 Props Drilling을 없앴다.</li>
 </ul>
 <p><strong>Props Drilling을 지운 <code>CodeContent.tsx</code></strong></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/4fc284b2-41da-4d4e-afc6-d3d9ceb3a481/image.png" alt="image.png"></p>
+
+![image (38)](https://github.com/user-attachments/assets/0a595729-8be2-4319-8bc0-88569f2aa2f5)
+
 <ul>
 <li><code>CodeContent</code> 컴포넌트를 없애고 <code>CodeViewer</code> 컴포넌트로 합쳐졌다.</li>
 </ul>
@@ -181,20 +192,29 @@
 <ul>
 <li>애니메이션 지속  시간 상수화</li>
 </ul>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/50fca821-f829-4dce-9d4e-a9033c2f8bc5/6ea7dfee-206b-49b0-8369-ab41c0a63db9.png" alt="image.png"></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/47224a3c-375c-4602-b29c-325496338781/image.png" alt="image.png"></p>
+
+![image (39)](https://github.com/user-attachments/assets/09f9805b-5d23-4b3e-9256-d2ecae6cd389)
+
+![image (40)](https://github.com/user-attachments/assets/ad400f25-22af-457a-8309-398d38bd3639)
 
 <br/>
 
 <h3>✏️ <strong>customhook, 유틸함수, 타입분리 등 기능별로 분리.</strong></h3>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/1efbabca-4c17-4ee7-82e4-545c187cb215/406055037-8f693dcf-1dec-49ca-b82e-01c6889d4798.png" alt="406055037-8f693dcf-1dec-49ca-b82e-01c6889d4798.png"></p>
+
+![image (40)](https://github.com/user-attachments/assets/ceaa7210-a1cc-4092-98e8-fe46f591481d)
+
 <p>• 기존에는 components, styles, utils로만 이루어져 있었던 것을 폴더 구조를 더 나누고 추가하였다. utils에 함수들도 더 추가되었다.</p>
 <p>커스텀훅: <code>useDiffCodeAnimate.ts</code></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/7918abbf-020c-4b14-87f3-78dcab5f66b6/image.png" alt="image.png"></p>
+
+![image (43)](https://github.com/user-attachments/assets/da75137b-1ec6-4ce9-8761-07f0691e2c2a)
+
 <p>계산 로직: <code>getParsedCodeLineList.ts</code></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/5cd9fc7c-5757-46d6-9de0-a87fd5e8ae30/image.png" alt="image.png"></p>
+
+![image (44)](https://github.com/user-attachments/assets/54737583-4c70-41e1-93f1-8ecd5f9ffe99)
+
 <p>타입: <code>types/index.ts</code></p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/09eb5f25-425f-42b5-8637-1a242d0a9794/image.png" alt="image.png"></p>
+
+![image (45)](https://github.com/user-attachments/assets/bdd2b28b-320c-4047-9685-053fa7055252)
 
 <br/>
 
@@ -208,13 +228,19 @@
 <br/>
 
 <h3>✏️ <strong>index.ts로 export를 관리. import 경로를 줄여 가독성 향상 + 추상화</strong></h3>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/fda57956-20a0-4fe5-81ba-5246551b203e/406062051-672d1b11-c727-4bd3-9ccb-67f13c31bceb.png" alt="406062051-672d1b11-c727-4bd3-9ccb-67f13c31bceb.png"></p>
+
+![406062051-672d1b11-c727-4bd3-9ccb-67f13c31bceb](https://github.com/user-attachments/assets/3df50a21-57e9-4b0e-ae58-156d11027c61)
+
 
 <br/>
 
 <h2>🍀 결과</h2>
 <p>분리된 최종 구조.</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/53787a23-833d-4223-97ad-45d76b4d684c/c5327149-68f0-435c-836c-a7bd6fb090ed/image.png" alt="image.png"></p>
+
+![image (41)](https://github.com/user-attachments/assets/9fd1df2a-21b9-48e6-815d-1bea1d4c3d2e)
+
+
+
 <ul>
 <li>추상화, 중복 코드 제거, 파일 구조 정리, 유지보수성 향상, 가독성 개선</li>
 <li>코드 품질 점수 100점으로 향상</li>
