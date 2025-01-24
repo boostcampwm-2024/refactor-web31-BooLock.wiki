@@ -251,7 +251,7 @@
 
 <p><strong>🌐 참고 링크</strong></p>
 <ul>
-<li><a href="https://frontend-fundamentals.com/code/">https://frontend-fundamentals.com/code/</a></li>
+<li><a href="https://frontend-fundamentals.com/code/">좋은 코드의 기준</a></li>
 </ul>
 <!-- notionvc: e01f1c16-ee8e-46fd-a7ae-9ba7d055c83b --><!--EndFragment-->
 </body>
