@@ -207,6 +207,16 @@ gtag('config', 'G-SMXGZQRD0S');
 
 <br/>
 
+## 🍀 결론
+
+1. 서비스 유입률이 30%에서 60%로 증가한 것을 확인할 수 있었다.
+2. 유입 경로는 직접 URL 입력으로 들어오는 부분이 가장 컸다. (실 사용자보다는, 개발 중 테스트로 높은 수치가 생긴 듯 하다)
+3. 우리 BooLock 서비스의 평균 이탈률은 20% 정도이므로, 밑의 웹 사이트 별 평균 이탈률과 비교하면 상당히 낮은 수치임을 확인할 수 있었다 👍
+
+    ![](https://velog.velcdn.com/images/chlruddlf73/post/0212d445-3779-4316-b0e0-af8185ee5ae8/image.png)
+
+<br/>
+
 **🌐 참고 자료**
 
 - [Google Analytics](https://developers.google.com/analytics?hl=ko)
