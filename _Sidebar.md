@@ -23,7 +23,7 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/3%EF%B8%8F%E2%83%A3-%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">3️⃣주차</li>
   </ul>
 
-<h1>🌐 기존 서비스</h1>  
+<h1>🌐 서비스 초기 버전</h1>  
   <ul>
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock">Github [링크]</li> 
     <li><a href="https://github.com/boostcampwm-2024/web31-BooLock/wiki">Wiki [링크]</li>
