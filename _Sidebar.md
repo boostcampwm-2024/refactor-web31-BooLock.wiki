@@ -13,6 +13,8 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/HTTP-1.1-%E2%86%92-2.0-%E2%86%92-3.0-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0">HTTP 1.1 → 2.0 → 3.0 개선하기</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/CICD-%EA%B0%9C%EC%84%A0">CICD 개선</li>
     <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%E2%80%9CCode-%ED%95%98%EC%9D%B4%EB%9D%BC%EC%9D%B4%ED%8C%85%E2%80%9D-%EC%BD%94%EB%93%9C-%ED%92%88%EC%A7%88-%EA%B0%9C%EC%84%A0">“Code 하이라이팅” 코드 품질 개선</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%5BAWS%5D-EC2%EB%A1%9C-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0">[AWS] EC2로 서버 구축하기</li>
+    <li><a href="https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki/%5BMongoDB%5D-%EB%8B%A4%EB%A5%B8-%EC%84%9C%EB%B2%84%EB%A1%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B4%EC%A0%84%ED%95%98%EA%B8%B0">[MongoDB] 다른 서버로 데이터 이전하기</li>
 
   </ul>
 
