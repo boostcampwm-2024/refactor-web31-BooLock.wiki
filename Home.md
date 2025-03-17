@@ -1,6 +1,6 @@
 ### 🛠️ 리팩토링 Wiki
 
-이 페이지는 프로젝트의 CS 리팩토링을 위한 과정을 상세히 정리하기 위한 Wiki입니다.
+이 페이지는 프로젝트의 리팩토링 과정을 상세히 정리하기 위한 Wiki입니다.
 
 초기 버전의 [Github](https://github.com/boostcampwm-2024/web31-BooLock)와 [Wiki](https://github.com/boostcampwm-2024/web31-BooLock/wiki)는 해당 링크를 참고해 주세요
 
